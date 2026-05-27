@@ -1,0 +1,39 @@
+name: ClaudeToast
+options:
+  bundleIdPrefix: dev.mastropaolo
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    PRODUCT_BUNDLE_IDENTIFIER: dev.mastropaolo.ClaudeToast
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+    INFOPLIST_KEY_LSUIElement: YES
+    INFOPLIST_KEY_NSHumanReadableCopyright: ""
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  ClaudeToast:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+    info:
+      path: Info.plist
+      properties:
+        LSUIElement: YES
+        CFBundleName: ClaudeToast
+        CFBundleDisplayName: Claude Toast
+        CFBundleIdentifier: dev.mastropaolo.ClaudeToast
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        NSHighResolutionCapable: YES
+        LSMinimumSystemVersion: "13.0"

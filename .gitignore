@@ -1,0 +1,22 @@
+# Xcode / xcodebuild derived data
+build/
+DerivedData/
+
+# User-specific Xcode state
+**/xcuserdata/
+**/*.xcuserstate
+**/project.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Editor scratch
+*.swp
+*~
+.vscode/
+
+# Local hook test state
+.claude-toast/
+
+# Designer scratch
+design/*.patch
